@@ -1,0 +1,55 @@
+.review-background-pg{
+    background-image:url(https://assets.ccbp.in/frontend/react-js/reviews-bg.png);
+    height:100vh;
+    background-size: cover;
+    padding: 20px;
+    text-align: center;
+}
+
+.review-heading{
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    font-family:'roboto';
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.carousel-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    
+}
+.left-arrow-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.arrow-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.right-arrow-container{
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.username{
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    font-family:'roboto';
+}
+.company-name{
+    color: #171f46;
+    font-size: 10px;
+    font-weight: 500;
+    font-family:'roboto';
+}
+.desc{
+    color: #171f46;
+    font-size: 15px;
+    font-weight: 500;
+    font-family:'roboto';
+}
